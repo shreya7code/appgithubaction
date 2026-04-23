@@ -1,1 +1,1 @@
-This is a pythin app
+This is a python app
